@@ -1,12 +1,14 @@
 # How to Publish New Blog in WordPress.com
+
 This is a step by step guide for new users to help them publish their own blog on [WordPress.com](https://Wordpress.com/)  just by following a few easy steps.
 
 ## Preface
+
 WordPress is world's one of the most popular free and opensource [content management system(CMS)](https://en.wikipedia.org/wiki/Content_management_system). This is one of the easiest available platform to publish a free blog or build up a website. This documentation will provide the first time users with all the steps to publish their first, free blog.
 
 For more detailed information visit website:[WordPress.com](https://Wordpress.com/)
 
-## How to create an Account
+## Creating an Account
 
 1. Visit the website:[WordPress.com](https://Wordpress.com/)
 2. Click on **Start your Website**
@@ -17,7 +19,7 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 6. Finally click on **Create an Account**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/WordPress.com_%20Create%20a%20Free%20Website%20or%20Blog%20-%20Google%20Chrome%2019-08-2021%2019_22_30.png)
 
-## How to get a Domain
+## Getting a Domain
 
 1. Now create a domain name.
 2. Select the option available for free.
@@ -25,4 +27,9 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 3. Once redirected to the next page click on **Start with Free site**
 4. The next screen on display will be your website's new dashboard.
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Site%20Title%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2019-08-2021%2020_33_21.png)
- 
+5. Complete the checklist one by one under- **Site Setup**
+6. Go to your mailbox and complete the confirmation of your email address.
+7. After mail confirmation, you will be redirected to your dashboard once again.
+
+## Naming the Site
+1. Click on **Name your Site**
