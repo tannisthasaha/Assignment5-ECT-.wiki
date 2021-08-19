@@ -25,5 +25,5 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 3. Once redirected to the next page click on **Start with Free site**
 4. The next screen on display will be your website's new dashboard.
 5.
-![image](
+![image](https://github.com/tannisthasaha/Assignment5-ECT-/commit/ea593734220a2f81780051099e5f80c7416a5549)
  
