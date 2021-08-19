@@ -15,5 +15,6 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 4. Enter a user name of your choice
 5. Put a Password
 6. Finally click on **Create an Account**
+![image](
 
  
