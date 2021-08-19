@@ -33,3 +33,4 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 
 ## Naming the Site
 1. Click on **Name your Site**
+![image](
