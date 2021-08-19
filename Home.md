@@ -36,4 +36,4 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Site%20Title%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2019-08-2021%2021_32_58.png)
 2. Enter a title
 3. Then click on **Save Settings**
-![image](
+![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/General%20Settings%20%E2%80%B9%20Site%20Title%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2019-08-2021%2022_33_56.png)
