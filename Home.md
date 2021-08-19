@@ -10,5 +10,10 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 
 1. Visit the website:[WordPress.com](https://Wordpress.com/)
 2. Click on **Start your Website**
+![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/WordPress.com_%20Create%20a%20Free%20Website%20or%20Blog%20-%20Google%20Chrome%2019-08-2021%2018_59_55%20(2).png)
+3. Enter your email address
+4. Enter a user name of your choice
+5. Put a Password
+6. Finally click on **Create an Account**
 
  
