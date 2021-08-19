@@ -23,6 +23,7 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 2. Select the option available for free.
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/WordPress.com_%20Create%20a%20Free%20Website%20or%20Blog%20-%20Google%20Chrome%2019-08-2021%2019_26_57.png)
 3. Once redirected to the next page click on **Start with Free site**
-
-
+4. The next screen on display will be your website's new dashboard.
+5.
+![image](
  
