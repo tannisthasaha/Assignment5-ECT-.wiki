@@ -16,7 +16,7 @@ This is a step by step guide for new users to help them publish their own blog o
 
 ## Preface
 
-WordPress is world's one of the most popular free and opensource [content management system(CMS)](https://en.wikipedia.org/wiki/Content_management_system). This is one of the easiest available platform to publish a free blog or build up a website. This documentation will provide the first time users with all the steps to publish their first, free blog.
+WordPress is world's one of the most popular [free and opensource](https://en.wikipedia.org/wiki/Free_and_open-source_software) [content management system(CMS)](https://en.wikipedia.org/wiki/Content_management_system). This is one of the easiest available platform to publish a free blog or build up a website. This documentation will provide the first time users with all the steps to publish their first, free blog.
 
 For more detailed information visit website:[WordPress.com](https://Wordpress.com/)
 
