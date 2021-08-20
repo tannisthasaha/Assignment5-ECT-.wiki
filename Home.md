@@ -1,3 +1,13 @@
+# Table of Contents
+1. [How to Publish New Blog in WordPress.com](#How-to-Publish-New-Blog=in-WordPress.com)
+2. [Preface](#Preface)
+3. [Creating an Account](#Creating-an-Account)
+4. [Getting a Domain](#Getting-a-Domain)
+5. [Naming the Site](#Naming-the-Site)
+
+
+
+
 # How to Publish New Blog in WordPress.com
 
 This is a step by step guide for new users to help them publish their own blog on [WordPress.com](https://Wordpress.com/)  just by following a few easy steps.
