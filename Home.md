@@ -49,3 +49,6 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/General%20Settings%20%E2%80%B9%20Site%20Title%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2019-08-2021%2022_33_56.png)
 4. After completion click on **Return To My Home**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/General%20Settings%20%E2%80%B9%20Site%20Title%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2019-08-2021%2022_34_37.png)
+
+## Creating Page
+1. Go to the sidebar of your Homepage and click on **Pages > Add New**
