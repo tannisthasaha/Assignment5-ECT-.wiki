@@ -4,6 +4,8 @@
 3. [Creating an Account](#Creating-an-Account)
 4. [Getting a Domain](#Getting-a-Domain)
 5. [Naming the Site](#Naming-the-Site)
+6. [Creating Pages](#Creating-Pages)
+
 
 
 
@@ -50,7 +52,7 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 4. After completion click on **Return To My Home**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/General%20Settings%20%E2%80%B9%20Site%20Title%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2019-08-2021%2022_34_37.png)
 
-## Creating Page
+## Creating Pages
 1. Go to the sidebar of your Homepage and click on **Pages > Add New**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2020-08-2021%2019_29_19.png)
 2. 
