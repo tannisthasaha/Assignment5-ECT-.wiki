@@ -56,9 +56,10 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 1. Go to the sidebar of your Homepage and click on **Pages > Add New**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2020-08-2021%2019_29_19.png)
 2. Once in the new screen you can choose from the various layouts of pages provides . 
-3. Click on the desired layout option, or you can also choose a blank page and edit to fit your requirements.
+3. Click on the desired layout option, or you can also choose a **Blank Page** and edit to fit your requirements.
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/New%20Page%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2020-08-2021%2022_01_45.png)
 4. Now click on **Publish**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2020-08-2021%2019_38_24.png)
 
-* **Note**-You may also continue creating various other pages.
+* **Note**-You may continue creating other pages for your blog.
+Creating a Menu
