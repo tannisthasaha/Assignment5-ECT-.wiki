@@ -65,3 +65,4 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 * **Note**-You may continue creating other pages for your blog.
 
 ## Creating a Menu
+1. Go to the side bar of your Homepage and click on ** Appearance > Menu**
