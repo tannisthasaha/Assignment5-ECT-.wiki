@@ -68,3 +68,4 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 1. Go to the side bar of your Homepage and click on **Appearance > Menus**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2024-08-2021%2020_33_05.png)
 2. Once in the new screen click on Create **New Menu**
+![image](
