@@ -78,3 +78,5 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/Customize_%20Tanny's%20Musings%20-%20Google%20Chrome%2024-08-2021%2021_11_41.png)
 7. Once selected you can click and drag them to reorder
 8. Click on **Save Changes**
+![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/Customize_%20Tanny's%20Musings%20-%20Google%20Chrome%2024-08-2021%2021_12_11.png)
+
