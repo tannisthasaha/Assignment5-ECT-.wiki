@@ -70,4 +70,4 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 2. Once in the new screen click on Create **New Menu**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/Customize_%20Tanny's%20Musings%20-%20Google%20Chrome%2024-08-2021%2021_01_52.png)
 3. Now name the menu under the tag **Menu Name**
-4. Select the** Menu Location**, then click on ** Next**
+4. Select the ** Menu Location** , then click on ** Next**
