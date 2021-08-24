@@ -5,6 +5,7 @@
 4. [Getting a Domain](#Getting-a-Domain)
 5. [Naming the Site](#Naming-the-Site)
 6. [Creating Pages](#Creating-Pages)
+7. [Creating Menu](#Creating-Menu)
 
 
 
@@ -62,4 +63,5 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2020-08-2021%2019_38_24.png)
 
 * **Note**-You may continue creating other pages for your blog.
-Creating a Menu
+
+## Creating a Menu
