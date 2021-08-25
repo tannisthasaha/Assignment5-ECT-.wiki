@@ -83,4 +83,4 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 ## Editing Pages
 1. Go to the dashboard and click on **Pages > All Pages**
 2. Click on the three dots menu of any one of the pages you want to edit
-![image](
+![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/Pages%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2025-08-2021%2018_49_54.png)
