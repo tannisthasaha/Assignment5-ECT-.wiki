@@ -90,3 +90,6 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 5. On the editing bar you can click on the three dots menu for more options
 6. Click on **Update** when done with the required editing
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/Pages%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2025-08-2021%2018_57_01.png)
+
+**Uploading Posts**
+1. 
