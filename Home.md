@@ -94,4 +94,7 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 **Uploading Posts**
 1. On the dashboard click on **Posts > Add New**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2025-08-2021%2021_16_21.png)
-2. 
+2. Give a title to your post under the head- **Add Title**
+3. Start typing post by entering text beneath that, you can click on **+** for more options to add in to your post.
+4. Once done click on **Publish**
+![image](
