@@ -6,7 +6,7 @@
 5. [Naming the Site](#Naming-the-Site)
 6. [Creating Pages](#Creating-Pages)
 7. [Creating Menu](#Creating-Menu)
-
+8. [Editing Pages](#Editing-Pages)
 
 
 
