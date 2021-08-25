@@ -95,11 +95,11 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 1. On the dashboard click on **Posts > Add New**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2025-08-2021%2021_16_21.png)
 2. Give a title to your post under the head- **Add Title**
-3. Start typing post by entering text beneath that, you can click on **+** for more options to add in to your post.
+3. Start typing post by entering text beneath that, you can click on **Plus Sign** for more options to add in to your post.
 4. Once done click on **Publish**
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/My%20Home%20%E2%80%B9%20Tanny's%20Musings%20%E2%80%94%20WordPress.com%20-%20Google%20Chrome%2025-08-2021%2021_27_34.png)
 
 * **Note-** You can also create posts from the layouts provided. 
- Click on **+**, under the dropdown menu click on **Pattern**, and select the desired layout.
+ Click on **Plus Sign**, under the dropdown menu click on **Pattern**, and select the desired layout.
 
 
