@@ -81,4 +81,6 @@ For more detailed information visit website:[WordPress.com](https://Wordpress.co
 ![image](https://github.com/tannisthasaha/Assignment5-ECT-/blob/main/Customize_%20Tanny's%20Musings%20-%20Google%20Chrome%2024-08-2021%2021_12_11.png)
 
 ## Editing Pages
-1.Go to the dashboard and click on **Pages > All Pages**
+1. Go to the dashboard and click on **Pages > All Pages**
+2. Click on the three dots menu of any one of the pages you want to edit
+![image](
